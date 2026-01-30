@@ -1,0 +1,20 @@
+{
+  "min_supported_version": 1,
+  "ads_enabled": false,
+  "feedback_mode": "form",
+  "feedback_form_url_es": "https://airtable.com/app5sp4gyfPR34hBJ/pagsUvyyuFkYHzNxE/form",
+  "feedback_form_url_en": "https://airtable.com/app5sp4gyfPR34hBJ/pagjsB5eF64pzpUph/form",
+  "privacy_policy_url_en": "",
+  "privacy_policy_url_es": "",
+  "android_store_url": "",
+  "ios_store_url": "",
+  "message": {
+    "id": "mvp_info_2",
+    "text": "¡Gracias por usar Stride! 🚀",
+    "type": "critical",
+    "frequency": "once_daily",
+    "startDate": "2026-01-30",
+    "endDate": "2026-02-04"
+  },
+  "maintenance_mode": false
+}
